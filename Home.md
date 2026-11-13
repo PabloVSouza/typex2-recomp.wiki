@@ -31,8 +31,8 @@ Game pages:
 - [SSF4 AE](Game-SSF4-AE)
 - [BlazBlue CS](Game-BlazBlue-CS)
 - [BlazBlue CT](Game-BlazBlue-CT)
-- Planned: [KOF '98 UM](Game-KOF-98-UM),
-  [KOF MI Regulation A](Game-KOF-MI-Regulation-A)
+- [KOF '98 UM](Game-KOF-98-UM)
+- Planned: [KOF MI Regulation A](Game-KOF-MI-Regulation-A)
 
 ## Quick start
 

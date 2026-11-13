@@ -11,7 +11,7 @@
 - [SSF4 AE](Game-SSF4-AE)
 - [BlazBlue CS](Game-BlazBlue-CS)
 - [BlazBlue CT](Game-BlazBlue-CT)
-- [KOF '98 UM](Game-KOF-98-UM) *(planned)*
+- [KOF '98 UM](Game-KOF-98-UM)
 - [KOF MI Reg. A](Game-KOF-MI-Regulation-A) *(planned)*
 
 **Guides**
