@@ -32,7 +32,7 @@ Game pages:
 - [BlazBlue CS](Game-BlazBlue-CS)
 - [BlazBlue CT](Game-BlazBlue-CT)
 - [KOF '98 UM](Game-KOF-98-UM)
-- In progress: [KOF MI Regulation A](Game-KOF-MI-Regulation-A)
+- [KOF MI Regulation A](Game-KOF-MI-Regulation-A)
 
 ## Quick start
 
