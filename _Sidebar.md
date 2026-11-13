@@ -12,7 +12,7 @@
 - [BlazBlue CS](Game-BlazBlue-CS)
 - [BlazBlue CT](Game-BlazBlue-CT)
 - [KOF '98 UM](Game-KOF-98-UM)
-- [KOF MI Reg. A](Game-KOF-MI-Regulation-A) *(planned)*
+- [KOF MI Reg. A](Game-KOF-MI-Regulation-A) *(in progress)*
 
 **Guides**
 - [Hardware](Hardware)
