@@ -15,6 +15,7 @@
 - [KOF MI Reg. A](Game-KOF-MI-Regulation-A)
 
 **Guides**
+- [Launcher](Launcher)
 - [Hardware](Hardware)
 - [Architecture](Architecture)
 - [Porting a game](Porting-a-Game)
