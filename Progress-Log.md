@@ -18,8 +18,17 @@ Milestones, newest first. `git log` has the details.
   features the backend needs) and hands each frame over with `set_image`;
   `X2_RENDERER=vulkan` in the game's `x2.env` selects it. SSF4 runs 59-60 fps
   except a few fight scenes (GPU 16.6 ms against GL's 13 ms); KOF '98 UM 60 fps.
-- **Speed (SSF4 fights on the tablet):** render targets as RGBA8 like GL's.
-  Vulkan still spends about 25% more GPU time than GL there.
+- **Speed (SSF4 on the tablet, RetroArch):** passes overlap now (a sampled texture
+  only holds back pixel shaders), render targets are RGBA8 like GL's. Fights:
+  10.5 ms of GPU time per frame against GL's 13 ms (the intro 10 against 11.6),
+  60 fps throughout. `X2_GPUTIME=2` gives GPU time per render target on Vulkan
+  too.
+- **Caches:** compiled SPIR-V and the pipeline cache are kept in the shader cache
+  folder (with GL's program binaries). Compiling during BlazBlue CS's opening
+  movie had starved its decoder of CPU time (blocky frames on the first run).
+- **Fair comparison:** fights are random stages, so GL and Vulkan are compared on
+  runs whose scene sequences match: fights 10.4 ms against 12.7 (18% less GPU
+  time), the intro 10.2 against 11.4; light UI scenes 2.0 against 1.66.
 
 ## 2026-11-13: Metal backend
 
