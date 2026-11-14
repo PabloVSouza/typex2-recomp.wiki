@@ -16,9 +16,12 @@
 
 **Guides**
 - [Launcher](Launcher)
-- [Hardware](Hardware)
+- [Android and RetroArch](Android-and-RetroArch)
+- [Controls](Controls)
+
+**Development**
+- [Building from source](Building)
 - [Architecture](Architecture)
 - [Porting a game](Porting-a-Game)
-- [Controls](Controls)
-- [Android and RetroArch](Android-and-RetroArch)
 - [Debugging](Debugging)
+- [Hardware](Hardware)
