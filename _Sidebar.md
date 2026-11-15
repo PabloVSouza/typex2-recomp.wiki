@@ -2,6 +2,7 @@
 
 **Status**
 - [Game status](Game-Status)
+- [Known issues](Known-Issues)
 - [Progress log](Progress-Log)
 
 **Games**

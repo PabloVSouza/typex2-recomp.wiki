@@ -16,6 +16,7 @@ Each game then runs in one of two ways:
 | Page | What it covers |
 |---|---|
 | [Game status](Game-Status) | Status of every Type X / X+ and Type X2 game, and the next candidates |
+| [Known issues](Known-Issues) | What doesn't work yet in the current version |
 | [Launcher](Launcher) | The desktop app: play, export for Android / RetroArch, downloaded build tools |
 | [Hardware](Hardware) | The Type X and Type X2 boards, and how the runtime stands in for them |
 | [Building from source](Building) | Desktop builds, tools, contributing, releases |
