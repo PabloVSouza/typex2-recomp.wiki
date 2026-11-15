@@ -26,6 +26,7 @@ Each game then runs in one of two ways:
 | [Android and RetroArch](Android-and-RetroArch) | Building, installing, ES-DE, performance work |
 | [Debugging](Debugging) | Methods that found past bugs, and the debugging switches |
 | [Progress log](Progress-Log) | What changed, milestone by milestone |
+| [Proposal: building on the device](On-Device-Builds) | An open question: a self-contained Android app that recompiles games itself |
 
 Game pages:
 - [KOF XII](Game-KOF-XII)

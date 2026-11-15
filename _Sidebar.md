@@ -4,6 +4,7 @@
 - [Game status](Game-Status)
 - [Known issues](Known-Issues)
 - [Progress log](Progress-Log)
+- [Proposal: on-device builds](On-Device-Builds)
 
 **Games**
 - [KOF XII](Game-KOF-XII)
