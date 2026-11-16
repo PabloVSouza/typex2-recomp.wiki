@@ -23,6 +23,7 @@ Each game then runs in one of two ways:
 | [Architecture](Architecture) | Recompiler and runtime internals |
 | [Porting a game](Porting-a-Game) | Steps to bring up a new game |
 | [Controls](Controls) | Keyboard, pads, `X2_PAD` / `X2_INPUT`, each game's layout |
+| [Save states](Save-States) | Saving and loading a moment of a fight, and the limits |
 | [Android and RetroArch](Android-and-RetroArch) | Building, installing, ES-DE, performance work |
 | [Debugging](Debugging) | Methods that found past bugs, and the debugging switches |
 | [Progress log](Progress-Log) | What changed, milestone by milestone |

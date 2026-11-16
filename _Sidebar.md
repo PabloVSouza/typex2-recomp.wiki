@@ -20,6 +20,7 @@
 - [Launcher](Launcher)
 - [Android and RetroArch](Android-and-RetroArch)
 - [Controls](Controls)
+- [Save states](Save-States)
 
 **Development**
 - [Building from source](Building)
