@@ -11,7 +11,7 @@ that isn't here? Report it in
 - **Linux and Windows:** playing games there is untested: development
   happens on a Mac. Reports are welcome, working or not.
 - **RetroArch:** no save states, rewind or run-ahead.
-- **RetroArch, switching games:** a closed game leaves 5-20 MB behind until
+- **RetroArch, switching games:** a closed game leaves 1-3 MB behind until
   RetroArch quits.
 
 ## Games
@@ -22,6 +22,9 @@ that isn't here? Report it in
 - **BlazBlue: Continuum Shift:** loading pauses of up to about 230 ms on
   slower Android devices, outside fights
   ([details](Game-BlazBlue-CS#known-issues)).
+- **The King of Fighters XIII Climax:** on slower Android devices most stages
+  are too heavy for 60 fps in fights (about 50 on the test tablet: the game
+  thread needs 16.5-18 ms a frame); a few, like the green one, hold 60.
 - **The King of Fighters XIII:** starts in Japanese; switch the language in
   the test menu
   ([details](Game-KOF-XIII#known-issues)).
