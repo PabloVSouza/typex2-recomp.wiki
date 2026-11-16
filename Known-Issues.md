@@ -24,18 +24,15 @@ that isn't here? Report it in
 - **BlazBlue: Continuum Shift:** loading pauses of up to about 230 ms on
   slower Android devices, outside fights
   ([details](Game-BlazBlue-CS#known-issues)).
-- **The King of Fighters XIII Climax:** on slower Android devices most stages
-  are too heavy for 60 fps in fights (about 50 on the test tablet: the game
-  thread needs 16.5-18 ms a frame); a few, like the green one, hold 60.
 - **The King of Fighters: Maximum Impact Regulation A:** on Android, a fight
   starts after a ~1 s load, and each next team member after 0.3-0.5 s (the
   game's own loading). Not played by hand yet.
   Some test-menu sound
   effects are missing from the game's files
   ([details](Game-KOF-MI-Regulation-A#known-issues)).
-- **Super Street Fighter IV Arcade Edition:** on slower Android devices the
-  game thread is near its frame budget in fights (14-15.5 ms of 16.7 on the
-  test tablet), so some stages lose frames: 15-28 late per 120 depending on
-  the stage. No link play; the opening
+- **Super Street Fighter IV Arcade Edition:** on slower Android devices some
+  stages still lose frames in fights: 1-7 late per 120 on the test tablet.
+  These come from occasional 20-30 ms frames; the game thread averages
+  12-13.5 ms, and the GPU 10-12.5 ms. No link play; the opening
   movie's English audio track isn't in the game's files
   ([details](Game-SSF4-AE#known-issues)).
