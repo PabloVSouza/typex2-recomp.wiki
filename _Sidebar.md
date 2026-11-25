@@ -17,6 +17,7 @@
 - [KOF MI Reg. A](Game-KOF-MI-Regulation-A)
 - [Samurai Shodown EoD](Game-Samurai-Shodown-EoD)
 - [Gouketsuji Matsuri](Game-Gouketsuji-Matsuri)
+- [KOF 2002 UM](Game-KOF-2002-UM)
 
 **Guides**
 - [Launcher](Launcher)
