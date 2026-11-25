@@ -38,6 +38,8 @@ Game pages:
 - [BlazBlue CT](Game-BlazBlue-CT)
 - [KOF '98 UM](Game-KOF-98-UM)
 - [KOF MI Regulation A](Game-KOF-MI-Regulation-A)
+- [Samurai Shodown EoD](Game-Samurai-Shodown-EoD)
+- [Gouketsuji Ichizoku Matsuri](Game-Gouketsuji-Matsuri)
 
 ## Quick start
 

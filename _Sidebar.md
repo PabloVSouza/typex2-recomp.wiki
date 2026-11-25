@@ -15,6 +15,8 @@
 - [BlazBlue CT](Game-BlazBlue-CT)
 - [KOF '98 UM](Game-KOF-98-UM)
 - [KOF MI Reg. A](Game-KOF-MI-Regulation-A)
+- [Samurai Shodown EoD](Game-Samurai-Shodown-EoD)
+- [Gouketsuji Matsuri](Game-Gouketsuji-Matsuri)
 
 **Guides**
 - [Launcher](Launcher)
